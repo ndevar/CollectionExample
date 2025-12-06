@@ -1,0 +1,14 @@
+C:\Nithya Code\CollectionsExample\CollectionsExample\bin\Debug\net8.0\CollectionsExample.exe
+C:\Nithya Code\CollectionsExample\CollectionsExample\bin\Debug\net8.0\CollectionsExample.deps.json
+C:\Nithya Code\CollectionsExample\CollectionsExample\bin\Debug\net8.0\CollectionsExample.runtimeconfig.json
+C:\Nithya Code\CollectionsExample\CollectionsExample\bin\Debug\net8.0\CollectionsExample.dll
+C:\Nithya Code\CollectionsExample\CollectionsExample\bin\Debug\net8.0\CollectionsExample.pdb
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\CollectionsExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\CollectionsExample.AssemblyInfoInputs.cache
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\CollectionsExample.AssemblyInfo.cs
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\CollectionsExample.csproj.CoreCompileInputs.cache
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\CollectionsExample.dll
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\refint\CollectionsExample.dll
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\CollectionsExample.pdb
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\CollectionsExample.genruntimeconfig.cache
+C:\Nithya Code\CollectionsExample\CollectionsExample\obj\Debug\net8.0\ref\CollectionsExample.dll
